@@ -1,0 +1,13 @@
+name: Auction
+version: ${project.version}
+main: com.plusplus.auction.AuctionPlugin
+author: PlusPlus
+api-version: 1.16
+softdepend: [PlusPlus, Vault, Economy]
+permissions:
+  auction.use:
+    default: true
+  auction.sell:
+    default: true
+  auction.admin:
+    default: op

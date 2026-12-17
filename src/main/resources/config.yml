@@ -1,0 +1,9 @@
+currency: ''
+expire-hours: 48
+max-listings: 5
+listing-fee: '0'
+sales-tax: '0'
+min-price: '0'
+max-price: ''
+allow-creative: false
+blocked-items: []
